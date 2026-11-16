@@ -20,8 +20,8 @@
 
 | Project | What I work on | Role / stage |
 | --- | --- | --- |
-| [**TeoBench**](https://github.com/teo-nex/TeoBench) | Open model-reasoning benchmark with a 30-task Easy tier, [regraded community studies](https://github.com/teo-nex/TeoBench/tree/main/Easy-Bench/studies) and a separate [unverified report archive](https://github.com/teo-nex/TeoBench/tree/main/Easy-Bench/reports). | Maintainer · Open source |
-| [**Jev**](https://github.com/teo-nex/jew-codex-harness) | Configurable model and reasoning routing for Codex, guarded coding workers and model-independent idle compaction. | Maintainer · Public alpha |
+| [**TeoBench**](https://github.com/teo-nex/TeoBench) | Open model-reasoning benchmark with a 30-task Easy tier, [regraded community studies](https://github.com/teo-nex/TeoBench/tree/main/Easy-Bench/studies) and [isolated Pi/Codex trials](https://github.com/teo-nex/TeoBench/blob/main/docs/ISOLATED_INFERENCE.md). | Maintainer · Open source |
+| [**Jev**](https://github.com/teo-nex/jev-codex-harness) | Configurable model and reasoning routing for Codex, guarded coding workers and model-independent idle compaction. | Maintainer · Public alpha |
 | [**CanvasTTY**](https://github.com/howdeploy/CanvasTTY) | Even G2 smart-glasses integration, CanvasLink Android LAN control and native Codex orchestration for an AI-agent desktop. | Contributor · Merged upstream |
 | **Sky** | Experimental AI coding harness focused on token efficiency and development workflows. | Closed beta |
 
@@ -66,7 +66,11 @@ Work incorporated upstream through maintainer-authored PRs, with attribution: [S
 
 Open work includes [checkpoint safety #139480](https://github.com/NousResearch/hermes-agent/pull/139480) and [profile-scoped plugin discovery #139484](https://github.com/NousResearch/hermes-agent/pull/139484).
 
-<sub>PR counts checked on 5 Nov 2026. Submitted PRs, authored merges and maintainer-integrated work are credited separately.</sub>
+### DSH Hermes Memory
+
+[**Merged #3**](https://github.com/isheng-eqi/dsh-hermes-memory/pull/3) — prevented stale memory-panel edits and deletions from changing a different entry. Added regression coverage for static and dynamic modes.
+
+<sub>PR counts checked on 16 Nov 2026. Submitted PRs, authored merges and maintainer-integrated work are credited separately.</sub>
 
 ## English
 
