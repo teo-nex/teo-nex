@@ -20,8 +20,8 @@
 
 | Project | What I work on | Role / stage |
 | --- | --- | --- |
-| [**TeoBench**](https://github.com/teo-nex/TeoBench) | Open model-reasoning benchmark with a 30-task Easy tier, [regraded community studies](https://github.com/teo-nex/TeoBench/tree/main/Easy-Bench/studies) and [isolated Pi/Codex trials](https://github.com/teo-nex/TeoBench/blob/main/docs/ISOLATED_INFERENCE.md). | Maintainer · Open source |
-| [**Jev**](https://github.com/teo-nex/jev-codex-harness) | Configurable model and reasoning routing for Codex, guarded coding workers and model-independent idle compaction. | Maintainer · Public alpha |
+| [**TeoBench**](https://github.com/teo-nex/TeoBench) | Open model-reasoning benchmark with a 30-task Easy tier, [regraded community studies](https://github.com/teo-nex/TeoBench/tree/main/Easy-Bench/studies) and [isolated inference trials](https://github.com/teo-nex/TeoBench/blob/main/docs/ISOLATED_INFERENCE.md), including [subscription runs independent of Codex CLI and Pi](https://github.com/teo-nex/TeoBench/pull/15), and a [separately graded event-timeline task](https://github.com/teo-nex/TeoBench/pull/18). | Maintainer · Open source |
+| [**Jev**](https://github.com/teo-nex/jev-codex-harness) | [Per-model reasoning profiles](https://github.com/teo-nex/jev-codex-harness/pull/4) for Codex, [coding workers on macOS, Linux and Windows](https://github.com/teo-nex/jev-codex-harness/pull/6) and [model-independent idle compaction](https://github.com/teo-nex/jev-codex-harness/pull/10). | Maintainer · Public alpha |
 | [**CanvasTTY**](https://github.com/howdeploy/CanvasTTY) | Even G2 smart-glasses integration, CanvasLink Android LAN control and native Codex orchestration for an AI-agent desktop. | Contributor · Merged upstream |
 | **Sky** | Experimental AI coding harness focused on token efficiency and development workflows. | Closed beta |
 
@@ -41,7 +41,7 @@
 
 [**17 merged PRs**](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ateo-nex+repo%3Ahowdeploy%2FCanvasTTY) spanning agent control, smart glasses, Android, desktop reliability and collaboration.
 
-- **Canvas 2.0** — built the Living Forge animated theme, Home customization and file previews, and added shared Duo workspaces with connection diagnostics. [Merged #207](https://github.com/howdeploy/CanvasTTY/pull/207). Followed up with six bundled theme profiles and a compact Duo dialog. [Merged #208](https://github.com/howdeploy/CanvasTTY/pull/208).
+- **Canvas 2.0** — built the Living Forge animated theme, Home customization and file previews, and added shared Duo workspaces with connection diagnostics. [Merged #207](https://github.com/howdeploy/CanvasTTY/pull/207). Expanded the bundled collection to six animated themes: Living Forge, Kisa Nocturne, Teo Kurohane, Steampunk Airship, Brutalist Monolith and Cyberpunk Noodle Bar. Each has nine terminal variants across three detail levels and three activity states. Added full-profile previews and a compact Duo dialog. [Merged #208](https://github.com/howdeploy/CanvasTTY/pull/208).
 - **Even G2** — terminal output and AI-agent control through the glasses HUD, local voice dictation, session creation and local pairing. [Merged #50](https://github.com/howdeploy/CanvasTTY/pull/50).
 - **CanvasLink** — the original Android/desktop integration for streamed window video, touch control, terminal input and encrypted local pairing. [Merged #166](https://github.com/howdeploy/CanvasTTY/pull/166); the maintainer's [integration #168](https://github.com/howdeploy/CanvasTTY/pull/168) credits that work and documents subsequent UI, networking and release changes. [Earlier community alpha](https://github.com/teo-nex/CanvasLink).
 - **Agent workflow & reliability** — [Codex orchestration #32](https://github.com/howdeploy/CanvasTTY/pull/32), [conversation restore #80](https://github.com/howdeploy/CanvasTTY/pull/80), [pixel themes #98](https://github.com/howdeploy/CanvasTTY/pull/98), [macOS PTY fixes #140](https://github.com/howdeploy/CanvasTTY/pull/140) and [terminal lifecycle #171](https://github.com/howdeploy/CanvasTTY/pull/171).
@@ -59,6 +59,8 @@
 - **Canvas 2.0:** [Living Forge, Home tools and shared Duo #207](https://github.com/howdeploy/CanvasTTY/pull/207); [theme profiles and compact Duo dialog #208](https://github.com/howdeploy/CanvasTTY/pull/208).
 
 </details>
+
+Open for review: [Duo guest file browsing, terminal ownership and shared theme assets #211](https://github.com/howdeploy/CanvasTTY/pull/211).
 
 ### Hermes Agent
 
