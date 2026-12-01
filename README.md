@@ -40,15 +40,15 @@
 
 ### CanvasTTY
 
-[**17 merged PRs**](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ateo-nex+repo%3Ahowdeploy%2FCanvasTTY) spanning agent control, smart glasses, Android, desktop reliability and collaboration.
+[**19 merged PRs**](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ateo-nex+repo%3Ahowdeploy%2FCanvasTTY) spanning agent control, smart glasses, Android, desktop reliability and collaboration.
 
-- **Canvas 2.0** — built the Living Forge animated theme, Home customization and file previews, and added shared Duo workspaces with connection diagnostics. [Merged #207](https://github.com/howdeploy/CanvasTTY/pull/207). Expanded the bundled collection to six animated themes: Living Forge, Kisa Nocturne, Teo Kurohane, Steampunk Airship, Brutalist Monolith and Cyberpunk Noodle Bar. Each has nine terminal variants across three detail levels and three activity states. Added full-profile previews and a compact Duo dialog. [Merged #208](https://github.com/howdeploy/CanvasTTY/pull/208).
+- **Canvas 2.0** — built the Living Forge animated theme, Home customization and file previews, and added shared Duo workspaces with connection diagnostics. [Merged #207](https://github.com/howdeploy/CanvasTTY/pull/207). Expanded the bundled collection to six animated themes: Living Forge, Kisa Nocturne, Teo Kurohane, Steampunk Airship, Brutalist Monolith and Cyberpunk Noodle Bar. Each has nine terminal variants across three detail levels and three activity states. Added full-profile previews and a compact Duo dialog. [Merged #208](https://github.com/howdeploy/CanvasTTY/pull/208). Follow-up merges refined the Noodle Bar lantern animation and added Duo guest access to host folders, terminal ownership labels and shared theme assets. [#210](https://github.com/howdeploy/CanvasTTY/pull/210) · [#211](https://github.com/howdeploy/CanvasTTY/pull/211).
 - **Even G2** — terminal output and AI-agent control through the glasses HUD, local voice dictation, session creation and local pairing. [Merged #50](https://github.com/howdeploy/CanvasTTY/pull/50).
 - **CanvasLink** — the original Android/desktop integration for streamed window video, touch control, terminal input and encrypted local pairing. [Merged #166](https://github.com/howdeploy/CanvasTTY/pull/166); the maintainer's [integration #168](https://github.com/howdeploy/CanvasTTY/pull/168) credits that work and documents subsequent UI, networking and release changes. [Earlier community alpha](https://github.com/teo-nex/CanvasLink).
 - **Agent workflow & reliability** — [Codex orchestration #32](https://github.com/howdeploy/CanvasTTY/pull/32), [conversation restore #80](https://github.com/howdeploy/CanvasTTY/pull/80), [pixel themes #98](https://github.com/howdeploy/CanvasTTY/pull/98), [macOS PTY fixes #140](https://github.com/howdeploy/CanvasTTY/pull/140) and [terminal lifecycle #171](https://github.com/howdeploy/CanvasTTY/pull/171).
 
 <details>
-<summary>CanvasTTY · all 17 merged PRs</summary>
+<summary>CanvasTTY · all 19 merged PRs</summary>
 
 - **Agent control:** [Codex orchestration CLI and skill #32](https://github.com/howdeploy/CanvasTTY/pull/32); [per-card Codex conversation restore #80](https://github.com/howdeploy/CanvasTTY/pull/80).
 - **Even G2:** [full glasses integration #50](https://github.com/howdeploy/CanvasTTY/pull/50); [device-scoped transport keys #54](https://github.com/howdeploy/CanvasTTY/pull/54); [explicit answer-capture grant #55](https://github.com/howdeploy/CanvasTTY/pull/55); [local-network settings layout #56](https://github.com/howdeploy/CanvasTTY/pull/56).
@@ -57,25 +57,33 @@
 - **Browser zoom:** [native viewport and input coordinates at non-default UI zoom #165](https://github.com/howdeploy/CanvasTTY/pull/165).
 - **macOS:** [PTY descriptor leak fix #140](https://github.com/howdeploy/CanvasTTY/pull/140); [terminal lifecycle, resilient shutdown, compressed usage history and report layout #171](https://github.com/howdeploy/CanvasTTY/pull/171).
 - **Android:** [CanvasLink LAN window control #166](https://github.com/howdeploy/CanvasTTY/pull/166).
-- **Canvas 2.0:** [Living Forge, Home tools and shared Duo #207](https://github.com/howdeploy/CanvasTTY/pull/207); [theme profiles and compact Duo dialog #208](https://github.com/howdeploy/CanvasTTY/pull/208).
+- **Canvas 2.0:** [Living Forge, Home tools and shared Duo #207](https://github.com/howdeploy/CanvasTTY/pull/207); [theme profiles and compact Duo dialog #208](https://github.com/howdeploy/CanvasTTY/pull/208); [Noodle Bar lantern animation #210](https://github.com/howdeploy/CanvasTTY/pull/210); [Duo guest workspace and shared themes #211](https://github.com/howdeploy/CanvasTTY/pull/211).
 
 </details>
-
-Open for review: [Duo guest file browsing, terminal ownership and shared theme assets #211](https://github.com/howdeploy/CanvasTTY/pull/211).
 
 ### Hermes Agent
 
 [**21 submitted PRs**](https://github.com/pulls?q=is%3Apr+author%3Ateo-nex+repo%3ANousResearch%2Fhermes-agent) covering CLI behavior, file tools, MCP, schema validation, streaming, gateway and Desktop state.
 
-Work incorporated upstream through maintainer-authored PRs, with attribution: [Slack bot posts and canvas mentions #111411](https://github.com/NousResearch/hermes-agent/pull/111411), [MoA numeric settings #111355](https://github.com/NousResearch/hermes-agent/pull/111355), [cron DST handling #120314](https://github.com/NousResearch/hermes-agent/pull/120314) and [connection-scoped Desktop tabs #126182](https://github.com/NousResearch/hermes-agent/pull/126182).
+**7 credited commits in `main`** across five fixes incorporated through maintainer PRs:
 
-Open work includes [checkpoint safety #139480](https://github.com/NousResearch/hermes-agent/pull/139480) and [profile-scoped plugin discovery #139484](https://github.com/NousResearch/hermes-agent/pull/139484).
+- **Checkpoint rollback:** preserves user edits when a restored filename contains pattern characters. [Original #139480](https://github.com/NousResearch/hermes-agent/pull/139480) · [Merged #161837](https://github.com/NousResearch/hermes-agent/pull/161837).
+- **Desktop:** restores tabs and chat when switching backends and scopes tab deletion to the active connection. [Merged #126182](https://github.com/NousResearch/hermes-agent/pull/126182).
+- **Mixture of Agents:** handles non-finite fan-out cadence and temperature settings. [Merged #111355](https://github.com/NousResearch/hermes-agent/pull/111355).
+- **Cron:** compares due times correctly when clocks go back. [Merged #120314](https://github.com/NousResearch/hermes-agent/pull/120314).
+- **Slack:** preserves allowed bot posts and Canvas mentions. [Merged #111411](https://github.com/NousResearch/hermes-agent/pull/111411).
+
+Open draft: [profile-scoped plugin discovery #139484](https://github.com/NousResearch/hermes-agent/pull/139484).
 
 ### DSH Hermes Memory
 
 [**Merged #3**](https://github.com/isheng-eqi/dsh-hermes-memory/pull/3) — prevented stale memory-panel edits and deletions from changing a different entry. Added regression coverage for static and dynamic modes.
 
-<sub>PR counts checked on 27 Nov 2026. Submitted PRs, authored merges and maintainer-integrated work are credited separately.</sub>
+### Antigravity (community project)
+
+[**Open PR #73**](https://github.com/confeden/Antigravity/pull/73) for proxy configuration, secret-file handling and macOS package signing.
+
+<sub>Counts checked on 1 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
 
 ## English
 
