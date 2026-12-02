@@ -61,6 +61,8 @@
 
 </details>
 
+Open PR for v1.9.5-beta1: [30 audit fixes #216](https://github.com/howdeploy/CanvasTTY/pull/216), including a Windows regression test for waiting on concurrent browser downloads.
+
 ### Hermes Agent
 
 [**21 submitted PRs**](https://github.com/pulls?q=is%3Apr+author%3Ateo-nex+repo%3ANousResearch%2Fhermes-agent) covering CLI behavior, file tools, MCP, schema validation, streaming, gateway and Desktop state.
@@ -82,6 +84,23 @@ Open draft: [profile-scoped plugin discovery #139484](https://github.com/NousRes
 ### Antigravity (community project)
 
 [**Open PR #73**](https://github.com/confeden/Antigravity/pull/73) for proxy configuration, secret-file handling and macOS package signing.
+
+### Paperclip
+
+Two open drafts improve the issue list. [#23483](https://github.com/paperclipai/paperclip/pull/23483) keeps the active-filter badge accurate when a custom date range is empty. [#23484](https://github.com/paperclipai/paperclip/pull/23484) lets callers sort tied issues by a second key with its own direction.
+
+### OpenClaw
+
+Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/210692) preserves the trailing backslash in a bold table-row label, and [#210693](https://github.com/openclaw/openclaw/pull/210693) adds a helper to preview Discord message chunks using the caller’s rendering and splitting rules.
+
+### Storytold
+
+| Project | Open contribution |
+| --- | --- |
+| Soundcraft | [DSP metering, speaker routing and pitch detection #2024](https://github.com/storytold/soundcraft/pull/2024) |
+| Lightcraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) |
+| Filmcraft | [Source timecode display and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) |
+| Effectcraft | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) |
 
 <sub>Counts checked on 1 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
 
