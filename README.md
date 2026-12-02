@@ -38,6 +38,8 @@
 
 ## Open-source contributions
 
+As of 2 Dec 2026, I have opened [89 public pull requests](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex). Of those, 71 are in repositories owned by other accounts or organizations. **39 are open, 21 were merged, and 11 were closed without merging.** Selected contributions are listed below.
+
 ### CanvasTTY
 
 [**19 merged PRs**](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ateo-nex+repo%3Ahowdeploy%2FCanvasTTY) spanning agent control, smart glasses, Android, desktop reliability and collaboration.
@@ -73,7 +75,7 @@ Open PR for v1.9.5-beta1: [30 audit fixes #216](https://github.com/howdeploy/Can
 - **Desktop:** restores tabs and chat when switching backends and scopes tab deletion to the active connection. [Merged #126182](https://github.com/NousResearch/hermes-agent/pull/126182).
 - **Mixture of Agents:** handles non-finite fan-out cadence and temperature settings. [Merged #111355](https://github.com/NousResearch/hermes-agent/pull/111355).
 - **Cron:** compares due times correctly when clocks go back. [Merged #120314](https://github.com/NousResearch/hermes-agent/pull/120314).
-- **Slack:** preserves allowed bot posts and Canvas mentions. [Merged #111411](https://github.com/NousResearch/hermes-agent/pull/111411).
+- **Slack:** preserves allowed bot posts and Canvas mentions. [Merged in a contributor fork #13](https://github.com/liuhao1024/hermes-agent/pull/13). [Merged #111411](https://github.com/NousResearch/hermes-agent/pull/111411).
 
 Open draft: [profile-scoped plugin discovery #139484](https://github.com/NousResearch/hermes-agent/pull/139484).
 
@@ -102,7 +104,7 @@ Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/21
 | Filmcraft | [Source timecode display and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) |
 | Effectcraft | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) |
 
-<sub>Counts checked on 1 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
+<sub>PR counts checked on 2 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
 
 ## English
 
