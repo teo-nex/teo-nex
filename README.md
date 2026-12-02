@@ -38,7 +38,7 @@
 
 ## Open-source contributions
 
-As of 2 Dec 2026, I have opened [89 public pull requests](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex). Of those, 71 are in repositories owned by other accounts or organizations. **39 are open, 21 were merged, and 11 were closed without merging.** Selected contributions are listed below.
+As of 2 Dec 2026, I have submitted [**71 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **39 are open and 21 were merged**, including one merge in a Hermes Agent contributor fork. Of the 11 PRs closed without a direct merge, changes from eight were incorporated in full or in part through other PRs or release commits. Examples include the [CanvasTTY macOS fixes in 1.8.5-beta2](https://github.com/howdeploy/CanvasTTY/pull/170) and the [Hermes checkpoint rollback fix](https://github.com/NousResearch/hermes-agent/pull/161837).
 
 ### CanvasTTY
 
