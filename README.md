@@ -38,7 +38,7 @@
 
 ## Open-source contributions
 
-As of 2 Dec 2026, I have submitted [**71 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **39 are open and 21 were merged**, including one merge in a Hermes Agent contributor fork. Of the 11 PRs closed without a direct merge, changes from eight were incorporated in full or in part through other PRs or release commits. Examples include the [CanvasTTY macOS fixes in 1.8.5-beta2](https://github.com/howdeploy/CanvasTTY/pull/170) and the [Hermes checkpoint rollback fix](https://github.com/NousResearch/hermes-agent/pull/161837).
+As of 4 Dec 2026, I have submitted [**71 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **39 are open and 21 were merged**, including one merge in a Hermes Agent contributor fork. Of the 11 PRs closed without a direct merge, changes from eight were incorporated in full or in part through other PRs or release commits. Examples include the [CanvasTTY macOS fixes in 1.8.5-beta2](https://github.com/howdeploy/CanvasTTY/pull/170) and the [Hermes checkpoint rollback fix](https://github.com/NousResearch/hermes-agent/pull/161837).
 
 ### CanvasTTY
 
@@ -100,11 +100,11 @@ Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/21
 | Project | Open contribution |
 | --- | --- |
 | Soundcraft | [DSP metering, speaker routing and pitch detection #2024](https://github.com/storytold/soundcraft/pull/2024) |
-| Lightcraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) |
+| Lightcraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) · [Approved in review](https://github.com/storytold/lightcraft/pull/5010#pullrequestreview-6155680029) |
 | Filmcraft | [Source timecode display and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) |
 | Effectcraft | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) |
 
-<sub>PR counts checked on 2 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
+<sub>PR counts checked on 4 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
 
 ## English
 
