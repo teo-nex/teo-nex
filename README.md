@@ -24,7 +24,8 @@
 | [**Jev**](https://github.com/teo-nex/jev-codex-harness) | [Per-model reasoning profiles](https://github.com/teo-nex/jev-codex-harness/pull/4) for Codex, [coding workers on macOS, Linux and Windows](https://github.com/teo-nex/jev-codex-harness/pull/6) and [model-independent idle compaction](https://github.com/teo-nex/jev-codex-harness/pull/10). | Maintainer · Public alpha |
 | [**CanvasTTY**](https://github.com/howdeploy/CanvasTTY) | Even G2 smart-glasses integration, CanvasLink Android LAN control and native Codex orchestration for an AI-agent desktop. | Contributor · Merged upstream |
 | [**TeoGravity**](https://github.com/teo-nex/TeoGravity) | Installs and launches the official Google Antigravity CLI on macOS and Linux through a user-owned VPS, with instructions for agent-assisted setup. | Maintainer · Open source |
-| **Sky** · **SkySaaS** | | In development |
+| [**Sky**](https://github.com/teo-nex/Sky) | Coding agents delegate tasks to isolated workers over MCP and receive proposed changes with check results. | Open source · [Beta 4.8.9 released](https://github.com/teo-nex/Sky/releases/tag/v0.1.0-beta.4.8.9) |
+| **SkySaaS** | | In development |
 
 <details>
 <summary>More projects · Even G2 apps & CanvasTTY tools</summary>
