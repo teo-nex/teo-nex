@@ -39,7 +39,7 @@
 
 ## Open-source contributions
 
-As of 4 Dec 2026, I have submitted [**71 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **39 are open and 21 were merged**, including one merge in a Hermes Agent contributor fork. Of the 11 PRs closed without a direct merge, changes from eight were incorporated in full or in part through other PRs or release commits. Examples include the [CanvasTTY macOS fixes in 1.8.5-beta2](https://github.com/howdeploy/CanvasTTY/pull/170) and the [Hermes checkpoint rollback fix](https://github.com/NousResearch/hermes-agent/pull/161837).
+As of 7 Dec 2026, I have submitted [**89 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **55 are open and 22 were directly merged**, including one merge in a Hermes Agent contributor fork. **12 were closed without a direct merge.** Changes incorporated through maintainer PRs or releases are not counted as direct merges; examples include the [CanvasTTY macOS fixes in 1.8.5-beta2](https://github.com/howdeploy/CanvasTTY/pull/170) and the [Hermes checkpoint rollback fix](https://github.com/NousResearch/hermes-agent/pull/161837).
 
 ### CanvasTTY
 
@@ -64,7 +64,7 @@ As of 4 Dec 2026, I have submitted [**71 public PRs to repositories outside my a
 
 </details>
 
-Open PR for v1.9.5-beta1: [30 audit fixes #216](https://github.com/howdeploy/CanvasTTY/pull/216), including a Windows regression test for waiting on concurrent browser downloads.
+The maintainer confirmed that all ten commits from the [#216 audit fixes](https://github.com/howdeploy/CanvasTTY/pull/216) [shipped in v2.0.0-beta](https://github.com/howdeploy/CanvasTTY/pull/216#issuecomment-7398178544). The PR itself was closed, not merged. Two open follow-ups make [CanvasLink settings easier to find (#227)](https://github.com/howdeploy/CanvasTTY/pull/227) and [preserve trailing spaces in project paths (#228)](https://github.com/howdeploy/CanvasTTY/pull/228).
 
 ### Hermes Agent
 
@@ -82,30 +82,43 @@ Open draft: [profile-scoped plugin discovery #139484](https://github.com/NousRes
 
 ### DSH Hermes Memory
 
-[**Merged #3**](https://github.com/isheng-eqi/dsh-hermes-memory/pull/3) — prevented stale memory-panel edits and deletions from changing a different entry. Added regression coverage for static and dynamic modes.
+[**Merged #3**](https://github.com/isheng-eqi/dsh-hermes-memory/pull/3) — prevented stale memory-panel edits and deletions from changing a different entry. Added regression coverage for static and dynamic modes. [**Merged #32**](https://github.com/isheng-eqi/dsh-hermes-memory/pull/32) — rejects impossible cutoff dates such as February 30 instead of silently compacting records against a later date.
 
 ### Antigravity (community project)
 
 [**Open PR #73**](https://github.com/confeden/Antigravity/pull/73) for proxy configuration, secret-file handling and macOS package signing.
 
+### Firecrawl
+
+Two open drafts improve Markdown conversion: [#6186](https://github.com/firecrawl/firecrawl/pull/6186) preserves superscript text, [#6187](https://github.com/firecrawl/firecrawl/pull/6187) adds an opt-in bilingual paragraph layout. Two further open PRs fix local conversion: [#6258](https://github.com/firecrawl/firecrawl/pull/6258) keeps literal backtick fences inside code blocks, and [#6260](https://github.com/firecrawl/firecrawl/pull/6260) preserves literal list markers in local Markdown output.
+
 ### Paperclip
 
-Two open drafts improve the issue list. [#23483](https://github.com/paperclipai/paperclip/pull/23483) keeps the active-filter badge accurate when a custom date range is empty. [#23484](https://github.com/paperclipai/paperclip/pull/23484) lets callers sort tied issues by a second key with its own direction.
+Open drafts improve issue filtering and sorting: [#23483](https://github.com/paperclipai/paperclip/pull/23483) keeps the active-filter badge accurate when a custom date range is empty; [#23484](https://github.com/paperclipai/paperclip/pull/23484) lets callers sort tied issues by a second key with its own direction. New open PRs address Markdown parsing: [#24070](https://github.com/paperclipai/paperclip/pull/24070) respects tab stops after list markers, and [#24087](https://github.com/paperclipai/paperclip/pull/24087) fixes blockquote recovery after a fence inside a list item.
 
 ### OpenClaw
 
-Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/210692) preserves the trailing backslash in a bold table-row label, and [#210693](https://github.com/openclaw/openclaw/pull/210693) adds a helper to preview Discord message chunks using the caller’s rendering and splitting rules.
+Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/210692) preserves the trailing backslash in a bold table-row label, and [#210693](https://github.com/openclaw/openclaw/pull/210693) adds a helper to preview Discord message chunks using the caller’s rendering and splitting rules. A separate open PR, [#214601](https://github.com/openclaw/openclaw/pull/214601), uses one-based column numbers for unnamed Markdown table headers.
 
 ### Storytold
 
-| Project | Open contribution |
+| Project | Open contributions |
 | --- | --- |
-| Soundcraft | [DSP metering, speaker routing and pitch detection #2024](https://github.com/storytold/soundcraft/pull/2024) |
-| Lightcraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) · [Approved in review](https://github.com/storytold/lightcraft/pull/5010#pullrequestreview-6155680029) |
-| Filmcraft | [Source timecode display and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) |
-| Effectcraft | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) |
+| Soundcraft | [DSP metering, speaker routing and pitch detection #2024](https://github.com/storytold/soundcraft/pull/2024) · [Audio as MIDI pitch ceiling #2116](https://github.com/storytold/soundcraft/pull/2116) · [Peak meter release timing #2117](https://github.com/storytold/soundcraft/pull/2117) |
+| Lightcraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) · [Approved in review](https://github.com/storytold/lightcraft/pull/5010#pullrequestreview-6155680029) · [Validate cull-bench size before desktop connection #5195](https://github.com/storytold/lightcraft/pull/5195) · [Fix locked crop edge drags #5196](https://github.com/storytold/lightcraft/pull/5196) |
+| Filmcraft | [Source timecode display and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) · [Keep active transcript word during overlap #5613](https://github.com/storytold/filmcraft/pull/5613) · [Align timeline hit and locate at clip edges #5622](https://github.com/storytold/filmcraft/pull/5622) |
+| Effectcraft | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) · [Use destination path closure at interpolation endpoint #4512](https://github.com/storytold/effectcraft/pull/4512) |
+| Vectorcraft | [Use curve derivative for arc-length tangents #11138](https://github.com/storytold/vectorcraft/pull/11138) · [Fix shortest decimal ties in numeric script keys #11142](https://github.com/storytold/vectorcraft/pull/11142) |
+| Photocraft | [Preserve collinear overshoot in warped paths #21608](https://github.com/storytold/photocraft/pull/21608) |
 
-<sub>PR counts checked on 4 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
+<details>
+<summary>Earlier Storytold drafts</summary>
+
+[Vectorcraft #10556](https://github.com/storytold/vectorcraft/pull/10556) · [#10557](https://github.com/storytold/vectorcraft/pull/10557); [Filmcraft #5446](https://github.com/storytold/filmcraft/pull/5446) · [#5447](https://github.com/storytold/filmcraft/pull/5447); [Lightcraft #5011](https://github.com/storytold/lightcraft/pull/5011) · [#5012](https://github.com/storytold/lightcraft/pull/5012); [Photocraft #19067](https://github.com/storytold/photocraft/pull/19067) · [#19068](https://github.com/storytold/photocraft/pull/19068); [Effectcraft #4357](https://github.com/storytold/effectcraft/pull/4357) · [#4358](https://github.com/storytold/effectcraft/pull/4358).
+
+</details>
+
+<sub>PR counts checked on 7 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
 
 ## English
 
