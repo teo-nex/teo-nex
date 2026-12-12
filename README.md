@@ -24,7 +24,7 @@
 | [**Jev**](https://github.com/teo-nex/jev-codex-harness) | [Per-model reasoning profiles](https://github.com/teo-nex/jev-codex-harness/pull/4) for Codex, [coding workers on macOS, Linux and Windows](https://github.com/teo-nex/jev-codex-harness/pull/6) and [model-independent idle compaction](https://github.com/teo-nex/jev-codex-harness/pull/10). | Maintainer · Public alpha |
 | [**CanvasTTY**](https://github.com/howdeploy/CanvasTTY) | Even G2 smart-glasses integration, CanvasLink Android LAN control and native Codex orchestration for an AI-agent desktop. | Contributor · Merged upstream |
 | [**TeoGravity**](https://github.com/teo-nex/TeoGravity) | Installs and launches the official Google Antigravity CLI on macOS and Linux through a user-owned VPS, with instructions for agent-assisted setup. | Maintainer · Open source |
-| [**Sky**](https://github.com/teo-nex/Sky) | Coding agents delegate tasks to isolated workers over MCP and receive proposed changes with check results. | Open source · [Beta 4.8.9 released](https://github.com/teo-nex/Sky/releases/tag/v0.1.0-beta.4.8.9) |
+| [**Sky**](https://github.com/teo-nex/Sky) | Coding agents delegate tasks to isolated workers over MCP and receive proposed changes with check results. | Open source · [Beta 4.9.2 released](https://github.com/teo-nex/Sky/releases/tag/v0.1.0-beta.4.9.2) |
 | **SkySaaS** | | In development |
 
 <details>
@@ -39,11 +39,11 @@
 
 ## Open-source contributions
 
-As of 7 Dec 2026, I have submitted [**89 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **55 are open and 22 were directly merged**, including one merge in a Hermes Agent contributor fork. **12 were closed without a direct merge.** Changes incorporated through maintainer PRs or releases are not counted as direct merges; examples include the [CanvasTTY macOS fixes in 1.8.5-beta2](https://github.com/howdeploy/CanvasTTY/pull/170) and the [Hermes checkpoint rollback fix](https://github.com/NousResearch/hermes-agent/pull/161837).
+As of 12 Dec 2026, I have submitted [**93 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **52 are open and 29 were directly merged**, including one merge in a Hermes Agent contributor fork. **12 were closed without a direct merge.** Changes incorporated through maintainer PRs or releases are not counted as direct merges; examples include the [CanvasTTY macOS fixes in 1.8.5-beta2](https://github.com/howdeploy/CanvasTTY/pull/170) and the [Hermes checkpoint rollback fix](https://github.com/NousResearch/hermes-agent/pull/161837).
 
 ### CanvasTTY
 
-[**19 merged PRs**](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ateo-nex+repo%3Ahowdeploy%2FCanvasTTY) spanning agent control, smart glasses, Android, desktop reliability and collaboration.
+[**22 merged PRs**](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ateo-nex+repo%3Ahowdeploy%2FCanvasTTY) spanning agent control, smart glasses, Android, desktop reliability and collaboration.
 
 - **Canvas 2.0** — built the Living Forge animated theme, Home customization and file previews, and added shared Duo workspaces with connection diagnostics. [Merged #207](https://github.com/howdeploy/CanvasTTY/pull/207). Expanded the bundled collection to six animated themes: Living Forge, Kisa Nocturne, Teo Kurohane, Steampunk Airship, Brutalist Monolith and Cyberpunk Noodle Bar. Each has nine terminal variants across three detail levels and three activity states. Added full-profile previews and a compact Duo dialog. [Merged #208](https://github.com/howdeploy/CanvasTTY/pull/208). Follow-up merges refined the Noodle Bar lantern animation and added Duo guest access to host folders, terminal ownership labels and shared theme assets. [#210](https://github.com/howdeploy/CanvasTTY/pull/210) · [#211](https://github.com/howdeploy/CanvasTTY/pull/211).
 - **Even G2** — terminal output and AI-agent control through the glasses HUD, local voice dictation, session creation and local pairing. [Merged #50](https://github.com/howdeploy/CanvasTTY/pull/50).
@@ -51,7 +51,7 @@ As of 7 Dec 2026, I have submitted [**89 public PRs to repositories outside my a
 - **Agent workflow & reliability** — [Codex orchestration #32](https://github.com/howdeploy/CanvasTTY/pull/32), [conversation restore #80](https://github.com/howdeploy/CanvasTTY/pull/80), [pixel themes #98](https://github.com/howdeploy/CanvasTTY/pull/98), [macOS PTY fixes #140](https://github.com/howdeploy/CanvasTTY/pull/140) and [terminal lifecycle #171](https://github.com/howdeploy/CanvasTTY/pull/171).
 
 <details>
-<summary>CanvasTTY · all 19 merged PRs</summary>
+<summary>CanvasTTY · all 22 merged PRs</summary>
 
 - **Agent control:** [Codex orchestration CLI and skill #32](https://github.com/howdeploy/CanvasTTY/pull/32); [per-card Codex conversation restore #80](https://github.com/howdeploy/CanvasTTY/pull/80).
 - **Even G2:** [full glasses integration #50](https://github.com/howdeploy/CanvasTTY/pull/50); [device-scoped transport keys #54](https://github.com/howdeploy/CanvasTTY/pull/54); [explicit answer-capture grant #55](https://github.com/howdeploy/CanvasTTY/pull/55); [local-network settings layout #56](https://github.com/howdeploy/CanvasTTY/pull/56).
@@ -61,10 +61,11 @@ As of 7 Dec 2026, I have submitted [**89 public PRs to repositories outside my a
 - **macOS:** [PTY descriptor leak fix #140](https://github.com/howdeploy/CanvasTTY/pull/140); [terminal lifecycle, resilient shutdown, compressed usage history and report layout #171](https://github.com/howdeploy/CanvasTTY/pull/171).
 - **Android:** [CanvasLink LAN window control #166](https://github.com/howdeploy/CanvasTTY/pull/166).
 - **Canvas 2.0:** [Living Forge, Home tools and shared Duo #207](https://github.com/howdeploy/CanvasTTY/pull/207); [theme profiles and compact Duo dialog #208](https://github.com/howdeploy/CanvasTTY/pull/208); [Noodle Bar lantern animation #210](https://github.com/howdeploy/CanvasTTY/pull/210); [Duo guest workspace and shared themes #211](https://github.com/howdeploy/CanvasTTY/pull/211).
+- **December follow-ups:** [CanvasLink settings and tablet controls #227](https://github.com/howdeploy/CanvasTTY/pull/227); [trailing spaces in project paths #228](https://github.com/howdeploy/CanvasTTY/pull/228); [private state, isolated launches, Duo and file previews #237](https://github.com/howdeploy/CanvasTTY/pull/237).
 
 </details>
 
-The maintainer confirmed that all ten commits from the [#216 audit fixes](https://github.com/howdeploy/CanvasTTY/pull/216) [shipped in v2.0.0-beta](https://github.com/howdeploy/CanvasTTY/pull/216#issuecomment-7398178544). The PR itself was closed, not merged. Two open follow-ups make [CanvasLink settings easier to find (#227)](https://github.com/howdeploy/CanvasTTY/pull/227) and [preserve trailing spaces in project paths (#228)](https://github.com/howdeploy/CanvasTTY/pull/228).
+The maintainer confirmed that all ten commits from the [#216 audit fixes](https://github.com/howdeploy/CanvasTTY/pull/216) [shipped in v2.0.0-beta](https://github.com/howdeploy/CanvasTTY/pull/216#issuecomment-7398178544). The PR itself was closed, not merged. An [open follow-up (#241)](https://github.com/howdeploy/CanvasTTY/pull/241) enables embedded animated PNGs in Markdown file previews.
 
 ### Hermes Agent
 
@@ -102,14 +103,15 @@ Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/21
 
 ### Storytold
 
-| Project | Open contributions |
-| --- | --- |
-| Soundcraft | [DSP metering, speaker routing and pitch detection #2024](https://github.com/storytold/soundcraft/pull/2024) · [Audio as MIDI pitch ceiling #2116](https://github.com/storytold/soundcraft/pull/2116) · [Peak meter release timing #2117](https://github.com/storytold/soundcraft/pull/2117) |
-| Lightcraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) · [Approved in review](https://github.com/storytold/lightcraft/pull/5010#pullrequestreview-6155680029) · [Validate cull-bench size before desktop connection #5195](https://github.com/storytold/lightcraft/pull/5195) · [Fix locked crop edge drags #5196](https://github.com/storytold/lightcraft/pull/5196) |
-| Filmcraft | [Source timecode display and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) · [Keep active transcript word during overlap #5613](https://github.com/storytold/filmcraft/pull/5613) · [Align timeline hit and locate at clip edges #5622](https://github.com/storytold/filmcraft/pull/5622) |
-| Effectcraft | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) · [Use destination path closure at interpolation endpoint #4512](https://github.com/storytold/effectcraft/pull/4512) |
-| Vectorcraft | [Use curve derivative for arc-length tangents #11138](https://github.com/storytold/vectorcraft/pull/11138) · [Fix shortest decimal ties in numeric script keys #11142](https://github.com/storytold/vectorcraft/pull/11142) |
-| Photocraft | [Preserve collinear overshoot in warped paths #21608](https://github.com/storytold/photocraft/pull/21608) |
+| Project | Merged into upstream | Open PRs |
+| --- | --- | --- |
+| SoundCraft | | [Nearest surround layer for point sources #2024](https://github.com/storytold/soundcraft/pull/2024) · [Audio as MIDI pitch range #2116](https://github.com/storytold/soundcraft/pull/2116) · [Peak meter release timing #2117](https://github.com/storytold/soundcraft/pull/2117) · [YIN pitch detection at lag boundaries #2260](https://github.com/storytold/soundcraft/pull/2260) |
+| LightCraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) · [Validate cull-bench size before desktop connection #5195](https://github.com/storytold/lightcraft/pull/5195) · [Fix locked crop edge drags #5196](https://github.com/storytold/lightcraft/pull/5196) | |
+| FilmCraft | [Align timeline hit and locate at clip edges #5622](https://github.com/storytold/filmcraft/pull/5622) | [Source timecode display and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) · [Keep active transcript word during overlap #5613](https://github.com/storytold/filmcraft/pull/5613) |
+| EffectCraft | | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) · [Use destination path closure at interpolation endpoint #4512](https://github.com/storytold/effectcraft/pull/4512) |
+| VectorCraft | | [Fix shortest decimal ties in numeric script keys #11142](https://github.com/storytold/vectorcraft/pull/11142) · [Original arc-length tangent PR #11138](https://github.com/storytold/vectorcraft/pull/11138), now tracked in craft-libs |
+| craft-libs | | [Use curve derivatives for arc-length tangents #7330](https://github.com/storytold/craft-libs/pull/7330) |
+| PhotoCraft | | [Preserve collinear overshoot in warped paths #21608](https://github.com/storytold/photocraft/pull/21608) |
 
 <details>
 <summary>Earlier Storytold drafts</summary>
@@ -118,7 +120,7 @@ Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/21
 
 </details>
 
-<sub>PR counts checked on 7 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
+<sub>PR counts checked on 12 Dec 2026. Directly merged PRs, submitted PRs and commits incorporated through maintainer PRs are counted separately.</sub>
 
 ## English
 
