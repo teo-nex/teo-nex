@@ -18,7 +18,7 @@ I build tools for coding agents and AI automation for business workflows.
 
 At [NEXCORE AI](https://nexcoreai.ru/), I build AI workflows for teams that compare supplier quotes, check incoming documents, or qualify leads before they reach the CRM. Each workflow leaves a result your team can review.
 
-[See a supplier-quote demo](https://nexcoreai.ru/sistemy/analiz-tenderov-i-kp) · [Tell me what you'd like to automate](https://t.me/Teo_Nex)
+[See a supplier-quote demo](https://nexcoreai.pro/systems/tender-proposal-analysis) · [Tell me what you'd like to automate](https://t.me/NexcoreAi)
 
 [Selected Projects](#selected-projects) · [Open Source](#open-source-contributions) · [English](#english) · [Русский](#русский)
 
@@ -147,7 +147,7 @@ I maintain **Sky** and **TeoBench**, and contribute to tools like **CanvasTTY** 
 
 - **[Sky](https://github.com/teo-nex/Sky)** отдаёт отдельную задачу воркеру по MCP и возвращает патч с результатами проверок. Главный агент остаётся на месте. [Установка на русском](https://github.com/teo-nex/Sky/blob/main/docs/QUICKSTART.ru.md).
 - **CanvasTTY и Hermes Agent:** [добавил управление агентами с Even G2](https://github.com/howdeploy/CanvasTTY/pull/50), а мой [фикс безопасного отката](https://github.com/NousResearch/hermes-agent/pull/161837) вошёл в релиз Hermes через PR мейнтейнера.
-- **[NEXCORE AI](https://nexcoreai.ru/):** сравнение КП, проверка документов и квалификация заявок с передачей в CRM. [Посмотреть демо сравнения КП](https://nexcoreai.ru/sistemy/analiz-tenderov-i-kp) · [Обсудить задачу в Telegram](https://t.me/Teo_Nex).
+- **[NEXCORE AI](https://nexcoreai.ru/):** сравнение КП, проверка документов и квалификация заявок с передачей в CRM. [Посмотреть демо сравнения КП](https://nexcoreai.ru/sistemy/analiz-tenderov-i-kp) · [Обсудить задачу в Telegram](https://t.me/NexcoreAi).
 
 ## Stack & tools
 
