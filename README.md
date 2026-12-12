@@ -1,11 +1,24 @@
+# Teo | Nexcore
+
+I build tools for coding agents and AI automation for business workflows.
+
+**[Sky](https://github.com/teo-nex/Sky)** lets your coding agent hand off a task over MCP and get back a patch with check results. Your main agent stays in control.
+
+**[Download Sky 4.9.2](https://github.com/teo-nex/Sky/releases/tag/v0.1.0-beta.4.9.2)** · [Установка Sky](https://github.com/teo-nex/Sky/blob/main/docs/QUICKSTART.ru.md) · **[Work with me](#work-with-me)** · [Русский](#русский)
+
+- **CanvasTTY:** [Added agent control on Even G2](https://github.com/howdeploy/CanvasTTY/pull/50). Read agent output on the glasses and dictate requests. [22 merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ateo-nex+repo%3Ahowdeploy%2FCanvasTTY).
+- **Hermes Agent:** [My safe rollback fix shipped via a maintainer PR](https://github.com/NousResearch/hermes-agent/pull/161837). It keeps unrelated edits intact during rollback.
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/animations/pixel-noir-poster.png" />
   <img src="assets/animations/pixel-noir.gif" alt="Пиксельный нуар: дождь за окном тёмного кабинета" width="100%" />
 </picture>
 
-# Teo | Nexcore
+## Work with me
 
-**AI agents · AR interfaces · Independent research**
+At [NEXCORE AI](https://nexcoreai.ru/), I build AI workflows for teams that compare supplier quotes, check incoming documents, or qualify leads before they reach the CRM. Each workflow leaves a result your team can review.
+
+[See a supplier-quote demo](https://nexcoreai.ru/sistemy/analiz-tenderov-i-kp) · [Tell me what you'd like to automate](https://t.me/Teo_Nex)
 
 [Selected Projects](#selected-projects) · [Open Source](#open-source-contributions) · [English](#english) · [Русский](#русский)
 
@@ -20,11 +33,11 @@
 
 | Project | What I work on | Role / stage |
 | --- | --- | --- |
+| [**Sky**](https://github.com/teo-nex/Sky) | Coding agents delegate tasks to isolated workers over MCP and receive proposed changes with check results. | Open source · [Beta 4.9.2 released](https://github.com/teo-nex/Sky/releases/tag/v0.1.0-beta.4.9.2) |
+| [**CanvasTTY**](https://github.com/howdeploy/CanvasTTY) | Even G2 smart-glasses integration, CanvasLink Android LAN control and native Codex orchestration for an AI-agent desktop. | Contributor · Merged upstream |
 | [**TeoBench**](https://github.com/teo-nex/TeoBench) | Open model-reasoning benchmark with a 30-task Easy tier, [regraded community studies](https://github.com/teo-nex/TeoBench/tree/main/Easy-Bench/studies) and [isolated inference trials](https://github.com/teo-nex/TeoBench/blob/main/docs/ISOLATED_INFERENCE.md), including [subscription runs independent of Codex CLI and Pi](https://github.com/teo-nex/TeoBench/pull/15), and a [separately graded event-timeline task](https://github.com/teo-nex/TeoBench/pull/18). | Maintainer · Open source |
 | [**Jev**](https://github.com/teo-nex/jev-codex-harness) | [Per-model reasoning profiles](https://github.com/teo-nex/jev-codex-harness/pull/4) for Codex, [coding workers on macOS, Linux and Windows](https://github.com/teo-nex/jev-codex-harness/pull/6) and [model-independent idle compaction](https://github.com/teo-nex/jev-codex-harness/pull/10). | Maintainer · Public alpha |
-| [**CanvasTTY**](https://github.com/howdeploy/CanvasTTY) | Even G2 smart-glasses integration, CanvasLink Android LAN control and native Codex orchestration for an AI-agent desktop. | Contributor · Merged upstream |
 | [**TeoGravity**](https://github.com/teo-nex/TeoGravity) | Installs and launches the official Google Antigravity CLI on macOS and Linux through a user-owned VPS, with instructions for agent-assisted setup. | Maintainer · Open source |
-| [**Sky**](https://github.com/teo-nex/Sky) | Coding agents delegate tasks to isolated workers over MCP and receive proposed changes with check results. | Open source · [Beta 4.9.2 released](https://github.com/teo-nex/Sky/releases/tag/v0.1.0-beta.4.9.2) |
 | **SkySaaS** | | In development |
 
 <details>
@@ -36,6 +49,8 @@
 - [**CanvasTTY design kit**](https://github.com/teo-nex/CanvasTTY-design-for-agents) — an agent-readable guide and reference kit for creating installable pixel themes.
 
 </details>
+
+**Sky in numbers:** In a [published 4.8.9 study](https://github.com/teo-nex/Sky/tree/v0.1.0-beta.4.9.2#skybench-results-for-489), Sky passed 45/49 attempts vs 44/49 for clean Codex across 19 tasks. Modeled API cost was about $0.80 vs $1.81, including failed attempts. This is a benchmark, not a production savings estimate.
 
 ## Open-source contributions
 
@@ -124,15 +139,15 @@ Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/21
 
 ## English
 
-I build AI-agent tools, research artificial intelligence and Web3, and develop applications for **Even G2** smart glasses. My current work spans model routing, reproducible reasoning benchmarks and interfaces that connect agents with everyday devices.
-
-My main focus is AI automation for businesses: document workflows, CRM integrations and agent systems. My background also includes systems administration, hardware and product design.
+I maintain **Sky** and **TeoBench**, and contribute to tools like **CanvasTTY** and **Hermes Agent**. My work spans model routing, reproducible benchmarks, and interfaces for coding agents, including **Even G2**.
 
 ## Русский
 
-Создаю инструменты для AI-агентов, исследую искусственный интеллект и Web3, разрабатываю приложения для умных очков **Even G2**. Сейчас работаю над маршрутизацией моделей, воспроизводимыми бенчмарками рассуждений и интерфейсами, которые связывают агентов с повседневными устройствами.
+Делаю инструменты для кодинг-агентов и автоматизирую рабочие процессы бизнеса.
 
-Основное направление — AI-автоматизация для бизнеса: документооборот, интеграции с CRM и агентские системы. Также есть опыт системного администрирования, работы с железом и дизайна продуктов.
+- **[Sky](https://github.com/teo-nex/Sky)** отдаёт отдельную задачу воркеру по MCP и возвращает патч с результатами проверок. Главный агент остаётся на месте. [Установка на русском](https://github.com/teo-nex/Sky/blob/main/docs/QUICKSTART.ru.md).
+- **CanvasTTY и Hermes Agent:** [добавил управление агентами с Even G2](https://github.com/howdeploy/CanvasTTY/pull/50), а мой [фикс безопасного отката](https://github.com/NousResearch/hermes-agent/pull/161837) вошёл в релиз Hermes через PR мейнтейнера.
+- **[NEXCORE AI](https://nexcoreai.ru/):** сравнение КП, проверка документов и квалификация заявок с передачей в CRM. [Посмотреть демо сравнения КП](https://nexcoreai.ru/sistemy/analiz-tenderov-i-kp) · [Обсудить задачу в Telegram](https://t.me/Teo_Nex).
 
 ## Stack & tools
 
