@@ -90,7 +90,7 @@ The maintainer confirmed that all ten commits from the [#216 audit fixes](https:
 **7 credited commits in `main`** across five fixes incorporated through maintainer PRs:
 
 - **Checkpoint rollback:** preserves user edits when a restored filename contains pattern characters. [Original #139480](https://github.com/NousResearch/hermes-agent/pull/139480) · [Merged #161837](https://github.com/NousResearch/hermes-agent/pull/161837).
-- **Desktop:** restores tabs and chat when switching backends and scopes tab deletion to the active connection. [Merged #126182](https://github.com/NousResearch/hermes-agent/pull/126182).
+- **Desktop:** separates saved session tabs by backend connection and profile, restoring the correct tab set when switching between local and remote backends. [Adopted from #121983 through #126182](https://github.com/NousResearch/hermes-agent/pull/126182).
 - **Mixture of Agents:** handles non-finite fan-out cadence and temperature settings. [Merged #111355](https://github.com/NousResearch/hermes-agent/pull/111355).
 - **Cron:** compares due times correctly when clocks go back. [Merged #120314](https://github.com/NousResearch/hermes-agent/pull/120314).
 - **Slack:** preserves allowed bot posts and Canvas mentions. [Merged in a contributor fork #13](https://github.com/liuhao1024/hermes-agent/pull/13). [Merged #111411](https://github.com/NousResearch/hermes-agent/pull/111411).
