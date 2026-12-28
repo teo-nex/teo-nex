@@ -55,7 +55,7 @@ At [NEXCORE AI](https://nexcoreai.ru/), I build AI workflows for teams that comp
 
 ## Open-source contributions
 
-As of 26 Dec 2026, I have submitted [**93 public PRs to repositories outside my account**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex). **[34 directly merged](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ateo-nex+-user%3Ateo-nex)** (including one in a Hermes Agent contributor fork); **[42 open](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Aopen+author%3Ateo-nex+-user%3Ateo-nex)**, including 14 drafts; 17 closed without a direct merge. Work carried into maintainer PRs is counted separately, not as another direct merge. Highlights include the Hermes rollback fix, FilmCraft transcript highlighting and VectorCraft curve tangents.
+As of 28 Dec 2026, I’ve submitted [**105 public pull requests**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex) to 20 repositories outside my account. [**41 merged**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex+is%3Amerged), [**44 are open**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex+is%3Aopen) and 20 closed without a direct merge. The 41 include one PR to a Hermes Agent contributor fork. I track work adopted through other authors’ PRs separately.
 
 ### CanvasTTY
 
@@ -95,50 +95,57 @@ The maintainer confirmed that all ten commits from the [#216 audit fixes](https:
 - **Cron:** compares due times correctly when clocks go back. [Merged #120314](https://github.com/NousResearch/hermes-agent/pull/120314).
 - **Slack:** preserves allowed bot posts and Canvas mentions. [Merged in a contributor fork #13](https://github.com/liuhao1024/hermes-agent/pull/13). [Merged #111411](https://github.com/NousResearch/hermes-agent/pull/111411).
 
-Open draft: [profile-scoped plugin discovery #139484](https://github.com/NousResearch/hermes-agent/pull/139484).
+[15 PRs are open](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Ateo-nex+repo%3ANousResearch%2Fhermes-agent), including fixes for [profile-scoped plugin discovery](https://github.com/NousResearch/hermes-agent/pull/139484), [literal backslashes in file edits](https://github.com/NousResearch/hermes-agent/pull/119709) and [code blocks in speech output](https://github.com/NousResearch/hermes-agent/pull/112329).
 
 ### DSH Hermes Memory
 
 [**Merged #3**](https://github.com/isheng-eqi/dsh-hermes-memory/pull/3) — prevented stale memory-panel edits and deletions from changing a different entry. Added regression coverage for static and dynamic modes. [**Merged #32**](https://github.com/isheng-eqi/dsh-hermes-memory/pull/32) — rejects impossible cutoff dates such as February 30 instead of silently compacting records against a later date.
 
-### Antigravity (community project)
+### AI-Unlocker (community project)
 
-[**Open PR #73**](https://github.com/confeden/Antigravity/pull/73) for proxy configuration, secret-file handling and macOS package signing.
+[Open PR #73](https://github.com/confeden/AI-Unlocker/pull/73) protects local settings files and rejects HTTPS proxy URLs when the connection would use plain TCP.
 
 ### Firecrawl
 
-Two open drafts improve Markdown conversion: [#6186](https://github.com/firecrawl/firecrawl/pull/6186) preserves superscript text, [#6187](https://github.com/firecrawl/firecrawl/pull/6187) adds an opt-in bilingual paragraph layout. Two further open PRs fix local conversion: [#6258](https://github.com/firecrawl/firecrawl/pull/6258) keeps literal backtick fences inside code blocks, and [#6260](https://github.com/firecrawl/firecrawl/pull/6260) preserves literal list markers in local Markdown output.
+Four PRs are open. [#6186](https://github.com/firecrawl/firecrawl/pull/6186) keeps superscripts distinct from ordinary digits. [#6187](https://github.com/firecrawl/firecrawl/pull/6187) adds a bilingual paragraph layout to the HTML renderer. [#6258](https://github.com/firecrawl/firecrawl/pull/6258) preserves literal backticks inside code blocks and [#6260](https://github.com/firecrawl/firecrawl/pull/6260) keeps list markers literal in Markdown output.
 
 ### Paperclip
 
-Open drafts improve issue filtering and sorting: [#23483](https://github.com/paperclipai/paperclip/pull/23483) keeps the active-filter badge accurate when a custom date range is empty; [#23484](https://github.com/paperclipai/paperclip/pull/23484) lets callers sort tied issues by a second key with its own direction. New open PRs address Markdown parsing: [#24070](https://github.com/paperclipai/paperclip/pull/24070) respects tab stops after list markers, and [#24087](https://github.com/paperclipai/paperclip/pull/24087) fixes blockquote recovery after a fence inside a list item.
+Two open PRs improve issue lists. [#23483](https://github.com/paperclipai/paperclip/pull/23483) keeps empty date ranges out of the filter count and [#23484](https://github.com/paperclipai/paperclip/pull/23484) lets each sort key use its own direction. Two more address Markdown parsing, covering [tab stops after list markers](https://github.com/paperclipai/paperclip/pull/24070) and [blockquotes after fenced code in lists](https://github.com/paperclipai/paperclip/pull/24087).
 
 ### OpenClaw
 
-Two open Markdown drafts: [#210692](https://github.com/openclaw/openclaw/pull/210692) preserves the trailing backslash in a bold table-row label, and [#210693](https://github.com/openclaw/openclaw/pull/210693) adds a helper to preview Discord message chunks using the caller’s rendering and splitting rules. A separate open PR, [#214601](https://github.com/openclaw/openclaw/pull/214601), uses one-based column numbers for unnamed Markdown table headers.
+My four open PRs cover [trailing backslashes in bold labels](https://github.com/openclaw/openclaw/pull/210692), [a helper for previewing Discord message chunks](https://github.com/openclaw/openclaw/pull/210693), [one-based numbering for unnamed table columns](https://github.com/openclaw/openclaw/pull/214601) and [rounding compact token counts to 1B instead of 1000M](https://github.com/openclaw/openclaw/pull/233690).
 
 ### Storytold
 
+[**15 of my PRs merged**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex+is%3Amerged+org%3Astorytold) across nine projects. [**16 remain open**](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Ateo-nex+-user%3Ateo-nex+is%3Aopen+org%3Astorytold).
+
 | Project | Merged into upstream | Open PRs |
 | --- | --- | --- |
-| SoundCraft | [Peak meter release timing #2117](https://github.com/storytold/soundcraft/pull/2117) | [Nearest surround layer #2024](https://github.com/storytold/soundcraft/pull/2024) (transfer to craft-libs proposed) · [Audio as MIDI pitch range #2116](https://github.com/storytold/soundcraft/pull/2116) · [YIN lag boundaries #2260](https://github.com/storytold/soundcraft/pull/2260) |
-| LightCraft | [HDR histogram counts, percentile ranks and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) · [Validate cull-bench size #5195](https://github.com/storytold/lightcraft/pull/5195) · [Fix locked crop edge drags #5196](https://github.com/storytold/lightcraft/pull/5196) | |
-| FilmCraft | [Timeline hit and locate at clip edges #5622](https://github.com/storytold/filmcraft/pull/5622) · [Overlapping transcript words #6151](https://github.com/storytold/filmcraft/pull/6151) (carried from [#5613](https://github.com/storytold/filmcraft/pull/5613)) | [Source timecode and mono web playback #5445](https://github.com/storytold/filmcraft/pull/5445) |
-| EffectCraft | [Shape-path endpoint interpolation and discrete switches during easing overshoot #4512](https://github.com/storytold/effectcraft/pull/4512) | [Zero-width YUV input and mono playback downmix #4356](https://github.com/storytold/effectcraft/pull/4356) |
-| VectorCraft | [Curve tangents incorporated through shared craft-libs #7330](https://github.com/storytold/craft-libs/pull/7330) (original [#11138](https://github.com/storytold/vectorcraft/pull/11138)) | [Shortest decimal ties in numeric script keys #11142](https://github.com/storytold/vectorcraft/pull/11142) |
-| craft-libs | [Curve derivatives for arc-length tangents #7330](https://github.com/storytold/craft-libs/pull/7330) | |
-| PhotoCraft | [Preserve collinear overshoot in warped paths #21608](https://github.com/storytold/photocraft/pull/21608) | |
-
-The VectorCraft guide-only alignment proposal [#10556](https://github.com/storytold/vectorcraft/pull/10556) was superseded by a maintainer fix [#13017](https://github.com/storytold/vectorcraft/pull/13017), rather than directly merged. SoundCraft's shared-panner migration is being discussed in [#3897](https://github.com/storytold/soundcraft/pull/3897); the port of #2024 is not yet a merged contribution.
+| SoundCraft | [Peak meter release timing #2117](https://github.com/storytold/soundcraft/pull/2117) · [High notes in Audio as MIDI #2116](https://github.com/storytold/soundcraft/pull/2116) · [MIDI routing documentation #4102](https://github.com/storytold/soundcraft/pull/4102) | [YIN pitch detection at lag boundaries #2260](https://github.com/storytold/soundcraft/pull/2260) |
+| LightCraft | [HDR histogram counts and resampling #5010](https://github.com/storytold/lightcraft/pull/5010) · [Cull benchmark size validation #5195](https://github.com/storytold/lightcraft/pull/5195) · [Locked crop drags #5196](https://github.com/storytold/lightcraft/pull/5196) · [Trailing spaces in ICC profile filenames #7086](https://github.com/storytold/lightcraft/pull/7086) | [Empty mask groups #5011](https://github.com/storytold/lightcraft/pull/5011) · [Preset field selection #5012](https://github.com/storytold/lightcraft/pull/5012) · [Black borders in HDR exposure estimates #7075](https://github.com/storytold/lightcraft/pull/7075) |
+| FilmCraft | [Timeline hits at clip edges #5622](https://github.com/storytold/filmcraft/pull/5622) · [Overlapping transcript words #6151](https://github.com/storytold/filmcraft/pull/6151) (carried from [#5613](https://github.com/storytold/filmcraft/pull/5613)) | [Source timecode and sample counts #5445](https://github.com/storytold/filmcraft/pull/5445) · [Empty source monitor #5446](https://github.com/storytold/filmcraft/pull/5446) · [Edit duration targets #5447](https://github.com/storytold/filmcraft/pull/5447) · [Resampled audio tails #7237](https://github.com/storytold/filmcraft/pull/7237) |
+| EffectCraft | [Path interpolation during easing overshoot #4512](https://github.com/storytold/effectcraft/pull/4512) | [Zero-width YUV and mono downmix #4356](https://github.com/storytold/effectcraft/pull/4356) · [Duplicate vertices at trim boundaries #5779](https://github.com/storytold/effectcraft/pull/5779) |
+| LoopCraft | [Inverse FFT scaling in reused buffers #607](https://github.com/storytold/loopcraft/pull/607) | — |
+| AutoCraft | [Moved lines in automatic merge limits #2278](https://github.com/storytold/autocraft/pull/2278) · [Avoiding duplicate worker wakeups #2279](https://github.com/storytold/autocraft/pull/2279) | — |
+| DeckCraft | [Exact end times for repeated animations #3301](https://github.com/storytold/deckcraft/pull/3301) | — |
+| PhotoCraft | [Collinear overshoot in warped paths #21608](https://github.com/storytold/photocraft/pull/21608) | [Short gradient handles #19067](https://github.com/storytold/photocraft/pull/19067) · [Gradient geometry across frames #19068](https://github.com/storytold/photocraft/pull/19068) |
+| craft-libs | [Curve derivatives for arc-length tangents #7330](https://github.com/storytold/craft-libs/pull/7330) | — |
+| VectorCraft | — | [Artboard spacing between locked anchors #10557](https://github.com/storytold/vectorcraft/pull/10557) · [Shortest decimal ties in script keys #11142](https://github.com/storytold/vectorcraft/pull/11142) |
+| ArtCraft | — | [Unknown image references in prompts #3235](https://github.com/storytold/artcraft/pull/3235) |
+| GridCraft | — | [Active cell in a shrinking selection #6012](https://github.com/storytold/gridcraft/pull/6012) |
 
 <details>
-<summary>Earlier Storytold proposals and drafts</summary>
+<summary>Related and closed proposals</summary>
 
-[VectorCraft #10557](https://github.com/storytold/vectorcraft/pull/10557); [FilmCraft #5446](https://github.com/storytold/filmcraft/pull/5446) · [#5447](https://github.com/storytold/filmcraft/pull/5447); [LightCraft #5011](https://github.com/storytold/lightcraft/pull/5011) · [#5012](https://github.com/storytold/lightcraft/pull/5012); [PhotoCraft #19067](https://github.com/storytold/photocraft/pull/19067) · [#19068](https://github.com/storytold/photocraft/pull/19068). Closed EffectCraft drafts: [#4357](https://github.com/storytold/effectcraft/pull/4357) · [#4358](https://github.com/storytold/effectcraft/pull/4358).
+- The VectorCraft tangent fix [#11138](https://github.com/storytold/vectorcraft/pull/11138) landed in the shared library through [craft-libs #7330](https://github.com/storytold/craft-libs/pull/7330). The guide alignment proposal [#10556](https://github.com/storytold/vectorcraft/pull/10556) was superseded by [#13017](https://github.com/storytold/vectorcraft/pull/13017).
+- I closed the SoundCraft [surround panner proposal #2024](https://github.com/storytold/soundcraft/pull/2024) after the project [moved the panner into a shared library](https://github.com/storytold/soundcraft/pull/3897).
+- EffectCraft proposals [#4357](https://github.com/storytold/effectcraft/pull/4357) and [#4358](https://github.com/storytold/effectcraft/pull/4358) closed without merging.
 
 </details>
 
-<sub>PR counts checked on 26 Dec 2026. Direct merges, open PRs, and work carried into maintainer PRs are distinguished; the same fix is not counted twice.</sub>
+<sub>PR counts checked on 28 Dec 2026. Each direct merge counts once.</sub>
 
 ## English
 
@@ -150,7 +157,7 @@ I created **Sky** and **Jev Codex Harness**, maintain **TeoBench**, and contribu
 
 - **[Sky](https://github.com/teo-nex/Sky)** отдаёт отдельную задачу воркеру по MCP и возвращает патч с результатами проверок. Главный агент остаётся на месте. [Установка на русском](https://github.com/teo-nex/Sky/blob/main/docs/QUICKSTART.ru.md).
 - **CanvasTTY:** 23 напрямую смерженных PR, включая систему кастомизации терминалов, [оркестрацию Codex](https://github.com/howdeploy/CanvasTTY/pull/32), [CanvasLink](https://github.com/howdeploy/CanvasTTY/pull/166) и [Even G2](https://github.com/howdeploy/CanvasTTY/pull/50).
-- **Hermes Agent и Storytold:** [безопасный откат](https://github.com/NousResearch/hermes-agent/pull/161837), [общая геометрия кривых](https://github.com/storytold/craft-libs/pull/7330), [интерполяция путей](https://github.com/storytold/effectcraft/pull/4512) и другие изменения в апстриме.
+- В **Hermes Agent** мой [патч для безопасного отката](https://github.com/NousResearch/hermes-agent/pull/161837) вошёл в PR мейнтейнера. В **Storytold** приняли [15 моих PR](#storytold), включая исправления [высоких нот при конвертации аудио в MIDI](https://github.com/storytold/soundcraft/pull/2116) и [времени завершения повторяющихся анимаций](https://github.com/storytold/deckcraft/pull/3301).
 - **[NEXCORE AI](https://nexcoreai.ru/):** сравнение КП, проверка документов и квалификация заявок с передачей в CRM. [Посмотреть демо сравнения КП](https://nexcoreai.ru/sistemy/analiz-tenderov-i-kp) · [Обсудить задачу в Telegram](https://t.me/NexcoreAi).
 
 ## Stack & tools
